@@ -1,8 +1,10 @@
+
+<img width="1200" height="400" alt="lucasAMBR(1)" src="https://github.com/user-attachments/assets/d24fdc4b-6674-4c79-8833-c42dc7eaab17" />
 <h1 align="left">👋 Hello There!!</h1>
 
 ###
 
-<h3 align="left">Hi, my name is Lucas Ambrósio. I'm a 23-year-old Full-Stack Developer and Software Engineering Intern based in Brazil, with a strong interest in backend development and software architecture. I'm passionate about Java — and I probably quote Star Wars more than I should.</h3>
+<h3 align="left">Hi, my name is Lucas Ambrósio. I'm a 23-year-old Full-Stack Developer based in Brazil, with a strong interest in backend development and software architecture. I'm passionate about PHP and Java — and I probably quote Star Wars more than I should. (and i use Arch btw)</h3>
 
 ###
 
@@ -25,15 +27,12 @@
 ###
 
 <div align="left">
-  <img src="https://skillicons.dev/icons?i=java" height="40" alt="java logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=spring" height="40" alt="spring logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=cs" height="40" alt="csharp logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=nodejs" height="40" alt="nodejs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="react logo"  />
+   <h3>Backend</h3>
+  <img src="https://skillicons.dev/icons?i=php,java,laravel,spring" />
+  <h3>Frontend</h3>
+  <img src="https://skillicons.dev/icons?i=javascript,typescript,nextjs,react" />
+  <h3>Tools</h3>
+  <img src="https://skillicons.dev/icons?i=docker,rabbitmq,git" />
 </div>
 
 ###
@@ -43,11 +42,7 @@
 ###
 
 <div align="left">
-  <img src="https://skillicons.dev/icons?i=ts" height="40" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=angular" height="40" alt="angularjs logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=py" height="40" alt="python logo"  />
+  <img src="https://skillicons.dev/icons?i=kubernetes,aws" />
 </div>
 
 ###
