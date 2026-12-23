@@ -22,7 +22,7 @@
   <img src="https://skillicons.dev/icons?i=docker,rabbitmq,git,linux,arch" alt="Docker, RabbitMQ, Git, Linux, Arch" />
 </div>
  
-<h2 align="left">📚 Currently Learning</h2>
+<h2 align="left">Currently Learning</h2>
  
 <div align="left">
   <img src="https://skillicons.dev/icons?i=kubernetes,aws" alt="Kubernetes, AWS" />
